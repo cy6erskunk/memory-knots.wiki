@@ -1,4 +1,6 @@
 - [iOS icons matrix](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/IconMatrix.html)
 - [Android homescreen icon](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/IconMatrix.html)
 - [MS "Customizing the Site Icon"](https://msdn.microsoft.com/library/gg491740(v=vs.85).aspx)
-- [MS Pinned Site](http://www.buildmypinnedsite.com/en)
+- [MS Pinned Sites Win 8/IE10](http://blogs.msdn.com/b/ie/archive/2012/06/08/high-quality-visuals-for-pinned-sites-in-windows-8.aspx)
+- [MS Pinned Sites - MSDN](https://msdn.microsoft.com/library/dn255024%28v=vs.85%29.aspx#msapplication-wide310x150logo)
+- [MS Pinned Site - generator](http://www.buildmypinnedsite.com/en)
