@@ -1,4 +1,5 @@
 - [iOS icons matrix](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/IconMatrix.html)
+- [Safari 9 pinned sites icon](https://developer.apple.com/library/prerelease/mac/releasenotes/General/WhatsNewInSafari/Articles/Safari_9.html#//apple_ref/doc/uid/TP40014305-CH9-SW20)
 - [Android homescreen icon](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/IconMatrix.html)
 - [MS "Customizing the Site Icon"](https://msdn.microsoft.com/library/gg491740(v=vs.85).aspx)
 - [MS Pinned Sites Win 8/IE10](http://blogs.msdn.com/b/ie/archive/2012/06/08/high-quality-visuals-for-pinned-sites-in-windows-8.aspx)
